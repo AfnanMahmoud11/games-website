@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Clicker+Script&family=Jost:ital,wght@0,100..900;1,100..900&family=Libertinus+Keyboard&family=Pacifico&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Smooch+Sans:wght@100..900&family=Story+Script&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/all.css" />
+    <link rel="stylesheet" href="css/login&register.css" />
+  </head>
+  <body>
+    <div class="tost-message"></div>
+    <div class="login-content">
+      <div class="container">
+        <div class="curved-shape"></div>
+        <div class="curved-shape2"></div>
+        <!-- login -->
+        <div class="form login">
+          <h2 class="animation" style="--D: 0; --s: 21">Login</h2>
+          <form action="#" class="form-box">
+            <div class="input animation" style="--D: 1; --s: 22">
+              <input id="name" type="text" class="loginName" />
+              <label for="name">User Name</label>
+              <i class="fa-solid fa-user"></i>
+              <span class="error-message"></span>
+            </div>
+            <div class="input animation" style="--D: 2; --s: 23">
+              <input id="pass" type="password" class="loginPass" />
+              <label for="pass">User password</label>
+              <i class="fa-solid fa-lock"></i>
+              <span class="error-message"></span>
+            </div>
+            <div class="input animation" style="--D: 3; --s: 24">
+              <button class="btn" type="submit">Login</button>
+            </div>
+            <div class="regi-link animation" style="--D: 4; --s: 25">
+              <p>
+                Don`t have an account?
+                <a href="#" class="signUpLink">Suign Up</a>
+              </p>
+            </div>
+          </form>
+        </div>
+        <div class="info-content login">
+          <h2 class="animation" style="--D: 0; --s: 21">Welcom Back!</h2>
+          <p class="animation" style="--D: 1; --s: 22">
+            Lorem ipsum dolor sit amet.
+          </p>
+        </div>
+        <!-- register -->
+        <div class="form register">
+          <h2 class="animation" style="--li: 17; --s: 0">Register</h2>
+          <form action="#" class="form-box">
+            <div class="input animation" style="--li: 18; --s: 1">
+              <input id="user_name" type="text" class="registerName" />
+              <label for="user_name">User Name</label>
+              <i class="fa-solid fa-user"></i>
+              <span class="error-message"></span>
+            </div>
+            <div class="input animation" style="--li: 18; --s: 1">
+              <input id="user_email" type="email" class="registerEmail" />
+              <label for="user_email">User Email</label>
+              <i class="fa-solid fa-envelope"></i>
+              <span class="error-message"></span>
+            </div>
+            <div class="input animation" style="--li: 19; --s: 2">
+              <input id="user_pass" type="password" class="registerPass" />
+              <label for="user_pass">User password</label>
+              <i class="fa-solid fa-lock"></i>
+              <span class="error-message"></span>
+            </div>
+            <div class="input animation" style="--li: 20; --s: 3">
+              <button class="btn" type="submit">Register</button>
+            </div>
+            <div class="regi-link animation" style="--li: 21; --s: 4">
+              <p>
+                I allready have an account?
+                <a href="#" class="signInLink">Sign In</a>
+              </p>
+            </div>
+          </form>
+        </div>
+        <div class="info-content register">
+          <h2 class="animation" style="--li: 17; --s: 0">Welcom</h2>
+          <p class="animation" style="--li: 18; --s: 1">
+            Lorem ipsum dolor sit amet.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- ================== -->
+    <script src="js/login&register.js"></script>
+  </body>
+</html>

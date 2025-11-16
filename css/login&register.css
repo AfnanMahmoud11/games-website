@@ -1,0 +1,272 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins";
+  color: #fff;
+}
+body {
+  background-color: #25252b;
+  position: relative;
+  height: 100vh;
+}
+.login-content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tost-message {
+  position: absolute;
+  top: 20px;
+  left: 10px;
+  font-family: "Playfair Display", serif;
+  padding: 20px;
+  border-radius: 15px;
+  transform: translateX(-400px);
+  transition: all 0.7s ease;
+}
+.container {
+  position: relative;
+  width: 750px;
+  height: 450px;
+  border: 2px solid #c378f8;
+  box-shadow: 0 0 25px #c378f8;
+  overflow: hidden;
+}
+.container .form {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  top: 0;
+  width: 50%;
+  height: 100%;
+}
+.container .form.login {
+  left: 0;
+  padding: 0 40px;
+}
+.container .form.login .animation {
+  transform: translateX(0%);
+  transition: 0.7s;
+  transition-delay: calc(0.1s * var(--s));
+  opacity: 1;
+}
+
+.container.active .form.login .animation {
+  transform: translateX(-120%);
+  opacity: 0;
+  transition-delay: calc(0.1s * var(--D));
+}
+
+.container .form.register {
+  right: 0;
+  padding: 0 60px;
+}
+.container .form.register .animation {
+  transform: translateX(120%);
+  transition: 0.7s;
+  opacity: 0;
+  transition-delay: calc(0.1s * var(--S));
+}
+.container.active .form.register .animation {
+  transform: translateX(0%);
+  transition-delay: calc(0.1s * var(--li));
+  opacity: 1;
+}
+.container .form h2 {
+  font-size: 32px;
+  text-align: center;
+}
+.container .form .input {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  margin-top: 30px;
+}
+.container .form .input input {
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  font-weight: 600;
+  font-size: 16px;
+  color: #ffff;
+  padding-right: 23px;
+  border-bottom: 2px solid #fff;
+}
+.container .form .input input:focus {
+  border-bottom: 2px solid #c378f8;
+}
+.container .form .input label {
+  position: absolute;
+  top: -13px;
+  left: 0;
+  font-size: 16px;
+  color: #fff;
+  transition: all 0.5s;
+}
+.container .form .input i {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  font-size: 18px;
+  transition: all 0.5s;
+}
+.container .form .input input:focus ~ label {
+  color: #c378f8;
+}
+.container .form .input input:focus ~ i {
+  color: #c378f8;
+}
+.container .form .input .btn {
+  position: relative;
+  width: 100%;
+  height: 45px;
+  background-color: transparent;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  border: 2px solid #c378f8;
+  overflow: hidden;
+  z-index: 1;
+}
+.container .form .input .btn::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 300%;
+  top: -100%;
+  left: 0;
+  background: linear-gradient(#25252b, #c378f8, #25252b, #c378f8);
+  z-index: -1;
+  transition: all 0.5s;
+}
+.container .form .input .btn:hover:before {
+  top: 0;
+}
+.container .form .regi-link {
+  font-size: 14px;
+  text-align: center;
+  margin: 20px 0 10px;
+}
+.container .form .regi-link a {
+  text-decoration: none;
+  color: #c378f8;
+  font-weight: 600;
+}
+.container .form .regi-link a:hover {
+  text-decoration: underline;
+}
+.info-content {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  width: 50%;
+}
+.info-content.login {
+  right: 0;
+  text-align: right;
+  padding: 0 40px 60px 150px;
+}
+.info-content.register {
+  left: 0;
+  text-align: left;
+  padding: 0 150px 60px 40px;
+  pointer-events: none;
+}
+.info-content.login h2,
+.info-content.register h2,
+.info-content.register p,
+.info-content.login p {
+  text-align: left;
+  font-size: 16px;
+}
+.info-content.login h2,
+.info-content.register h2 {
+  text-transform: uppercase;
+  font-size: 36px;
+  line-height: 1.3;
+}
+
+.container .info-content.login .animation {
+  transform: translateX(0);
+  transition: 0.7s;
+  transition-delay: calc(0.1s * var(--s));
+  opacity: 1;
+}
+.container.active .info-content.login .animation {
+  transform: translateX(120px);
+  opacity: 0;
+  transition-delay: calc(0.1s * var(--D));
+}
+.container .info-content.register .animation {
+  transform: translateX(-120px);
+  transition: 0.7s;
+  transition-delay: calc(0.1s * var(--s));
+  opacity: 0;
+  filter: blur(10);
+}
+.container.active .info-content.register .animation {
+  transform: translateX(0px);
+  transition-delay: calc(0.1s * var(--li));
+  opacity: 1;
+  filter: blur(0);
+}
+.container .curved-shape {
+  position: absolute;
+  right: 0;
+  top: -5px;
+  height: 600px;
+  width: 850px;
+  background: linear-gradient(45deg, #25252b, #c378f8);
+  transform: rotate(10deg) skewy(40deg);
+  transform-origin: bottom right;
+  transition: 1.5s ease;
+  transition-delay: 1.2s;
+}
+.container.active .curved-shape {
+  transform: rotate(0deg) skewy(0deg);
+  transition-delay: 0.5s;
+}
+.container .curved-shape2 {
+  position: absolute;
+  left: 250px;
+  top: 100%;
+  height: 700px;
+  width: 850px;
+  background-color: #25252b;
+  transform: rotate(0deg) skewy(0deg);
+  transform-origin: bottom left;
+  transition: 1s ease;
+  transition-delay: 0.5s;
+}
+.container.active .curved-shape2 {
+  transform: rotate(-11deg) skewy(-41deg);
+  transition-delay: 1.2s;
+}
+.error-message {
+  color: #fb503e;
+  font-size: 12px;
+}
+/* .error-message::before {
+  content: "!";
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background-color: #fb503e;
+  color: #ffff;
+  position: absolute;
+  left: -19px;
+  top: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
