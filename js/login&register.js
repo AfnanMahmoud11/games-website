@@ -22,10 +22,6 @@ loginLink.addEventListener("click", () => {
 });
 
 // =================< login functions >============================
-
-loginForm.addEventListener("input", () => {
-  validatLoginFields();
-});
 loginForm.addEventListener("submit", (e) => {
   e.preventDefault();
   const userPassword = loginPassword.value.trim();
